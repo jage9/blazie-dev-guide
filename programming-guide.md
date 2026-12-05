@@ -346,6 +346,10 @@ Then start the emulator and run the program.
 
 To record test results, write them into a variable in your program. The variable is in the program file. After the test, close the emulator and copy the program file out with `blazie_files extract`. Then read the results from the file.
 
+### Type 'n Speak firmware versions
+
+The June 2003 archive's `tns.exe` unpacks `TNSENG.TNS` (273,991 bytes, SHA-256 `fbcbef25734bede87b36c4a2e0ef7b22d7e9884c91ed7d7c950982b31336f946`). Emulator releases v0.7.5 and v0.9.6 ship a different build (273,985 bytes, SHA-256 `a317fae688f19bbbf4619d68d369d9f7e1e104618ee6a5141133e4d0ae2878b3`). Compare your file against both hashes to tell which build you have. For hashes of other bundled firmware, see `build-info.json` in release packages that include it.
+
 ## 14. Calls that are not fully known
 
 The firmware has more calls than sections 6 to 11 describe. Test these calls before you use them in a program.
